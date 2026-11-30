@@ -1,108 +1,97 @@
 {
-  "total_value": 7339.0,
-  "total_pnl": -6173.12,
-  "total_pnl_pct": -84.11,
+  "total_value": 6483.0,
+  "total_pnl": -2936.8,
+  "total_pnl_pct": -45.3,
   "risk_score": null,
-  "risk_level": "防守（双门槛关闭）",
+  "risk_level": "开放（双门槛开启）",
   "positions": [
     {
       "code": "000591",
       "name": "太阳能",
-      "shares": 300,
-      "cost": 4.5967,
-      "current_price": 4.22,
-      "profit_pct": -8.2,
-      "weight": 17.3
+      "shares": 400,
+      "cost": 4.8366,
+      "current_price": 4.28,
+      "profit_pct": -11.51,
+      "weight": 26.4
     },
     {
       "code": "002031",
       "name": "巨轮智能",
       "shares": 200,
-      "cost": 5.5625,
-      "current_price": 4.59,
-      "profit_pct": -17.48,
-      "weight": 12.5
-    },
-    {
-      "code": "002042",
-      "name": "华孚时尚",
-      "shares": 200,
-      "cost": 3.81,
-      "current_price": 4.23,
-      "profit_pct": 11.02,
-      "weight": 11.5
+      "cost": 6.1725,
+      "current_price": 4.9,
+      "profit_pct": -20.62,
+      "weight": 15.1
     },
     {
       "code": "002283",
       "name": "天润工业",
       "shares": 100,
       "cost": 4.565,
-      "current_price": 6.56,
-      "profit_pct": 43.7,
-      "weight": 8.9
-    },
-    {
-      "code": "600221",
-      "name": "海航控股",
-      "shares": 500,
-      "cost": 8.0047,
-      "current_price": 1.17,
-      "profit_pct": -85.38,
-      "weight": 8.0
+      "current_price": 6.86,
+      "profit_pct": 50.27,
+      "weight": 10.6
     },
     {
       "code": "601618",
       "name": "中国中冶",
       "shares": 100,
-      "cost": 3.39,
+      "cost": 3.334,
       "current_price": 2.54,
-      "profit_pct": -25.07,
-      "weight": 3.5
+      "profit_pct": -23.82,
+      "weight": 3.9
     },
     {
       "code": "601952",
       "name": "苏垦农发",
       "shares": 200,
       "cost": 9.9751,
-      "current_price": 7.75,
-      "profit_pct": -22.31,
-      "weight": 21.1
+      "current_price": 7.89,
+      "profit_pct": -20.9,
+      "weight": 24.3
     },
     {
       "code": "603993",
       "name": "洛阳钼业",
       "shares": 100,
       "cost": 34.6574,
-      "current_price": 12.64,
-      "profit_pct": -63.53,
-      "weight": 17.2
+      "current_price": 12.73,
+      "profit_pct": -63.27,
+      "weight": 19.6
     }
   ],
-  "risks": [
-    "上证3477 ≤ MA20 3605(趋势门槛)",
-    "sentiment_missing(情绪数据缺失,未判情绪门槛,MA20照常)"
-  ],
-  "timestamp": "2026-11-27T14:46:26",
+  "risks": [],
+  "timestamp": "2026-11-30T14:45:55",
   "alerts": [
     {
-      "id": 2287,
-      "ts": "2026-11-27 11:12:20",
-      "trade_date": "2026-11-27",
-      "code": "002042",
-      "name": "华孚时尚",
-      "type": "surge",
-      "message": "盘中大涨 8.02%",
-      "is_read": 1
+      "id": 3101,
+      "ts": "2026-11-30 11:23:39",
+      "trade_date": "2026-11-30",
+      "code": "002031",
+      "name": "巨轮智能",
+      "type": "target",
+      "message": "触及止盈参考位 4.86",
+      "is_read": 0
     },
     {
-      "id": 2277,
-      "ts": "2026-11-27 09:43:25",
-      "trade_date": "2026-11-27",
+      "id": 2710,
+      "ts": "2026-11-30 09:31:37",
+      "trade_date": "2026-11-30",
+      "code": "002283",
+      "name": "天润工业",
+      "type": "target",
+      "message": "触及止盈参考位 6.64",
+      "is_read": 0
+    },
+    {
+      "id": 2708,
+      "ts": "2026-11-30 09:30:36",
+      "trade_date": "2026-11-30",
       "code": "002042",
       "name": "华孚时尚",
       "type": "target",
-      "message": "触及止盈参考位 4.23",
-      "is_read": 1
+      "message": "触及止盈参考位 4.17",
+      "is_read": 0
     }
   ],
   "positions_source": "portfolio-api",

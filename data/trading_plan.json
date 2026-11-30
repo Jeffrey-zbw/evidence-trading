@@ -1,26 +1,19 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "plans": [
     {
       "name": "规则化提示",
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "当日双门槛关闭(上证3477 ≤ MA20 3605(趋势门槛)；sentiment_missing(情绪数据缺失,未判情绪门槛,MA20照常))，信号胜率偏低，建议轻仓防守"
+      "rules": "暂无特别风险提示，按既有止损/止盈纪律执行"
     },
     {
       "name": "规则化提示",
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "华孚时尚 已触及止盈线，可按计划部分兑现"
-    },
-    {
-      "name": "规则化提示",
-      "code": "",
-      "stop_profit": null,
-      "stop_loss": null,
-      "rules": "动量突破(momentum) 自动转观察:稳健分 -2.6% < -1%;该策略信号 observation-only,不建议新增仓位(仅供参考)"
+      "rules": "动量突破(momentum) 自动转观察:稳健分 -2.8% < -1%;该策略信号 observation-only,不建议新增仓位(仅供参考)"
     },
     {
       "name": "规则化提示",
