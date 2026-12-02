@@ -1,27 +1,45 @@
 {
-  "total_value": 6389.0,
-  "total_pnl": -3030.8,
-  "total_pnl_pct": -47.44,
+  "total_value": 8273.0,
+  "total_pnl": -7535.79,
+  "total_pnl_pct": -91.09,
   "risk_score": null,
   "risk_level": "防守（双门槛关闭）",
   "positions": [
     {
       "code": "000591",
       "name": "太阳能",
-      "shares": 400,
-      "cost": 4.8366,
+      "shares": 300,
+      "cost": 4.5967,
       "current_price": 4.2,
-      "profit_pct": -13.16,
-      "weight": 26.3
+      "profit_pct": -8.63,
+      "weight": 15.2
     },
     {
       "code": "002031",
       "name": "巨轮智能",
       "shares": 200,
-      "cost": 6.1725,
-      "current_price": 4.69,
-      "profit_pct": -24.02,
-      "weight": 14.7
+      "cost": 5.5625,
+      "current_price": 4.7,
+      "profit_pct": -15.51,
+      "weight": 11.4
+    },
+    {
+      "code": "002042",
+      "name": "华孚时尚",
+      "shares": 200,
+      "cost": 3.81,
+      "current_price": 4.18,
+      "profit_pct": 9.71,
+      "weight": 10.1
+    },
+    {
+      "code": "002181",
+      "name": "粤 传 媒",
+      "shares": 100,
+      "cost": 22.9667,
+      "current_price": 8.84,
+      "profit_pct": -61.51,
+      "weight": 10.7
     },
     {
       "code": "002283",
@@ -30,25 +48,34 @@
       "cost": 4.565,
       "current_price": 6.8,
       "profit_pct": 48.96,
-      "weight": 10.6
+      "weight": 8.2
+    },
+    {
+      "code": "600221",
+      "name": "海航控股",
+      "shares": 500,
+      "cost": 8.0047,
+      "current_price": 1.16,
+      "profit_pct": -85.51,
+      "weight": 7.0
     },
     {
       "code": "601618",
       "name": "中国中冶",
       "shares": 100,
-      "cost": 3.334,
+      "cost": 3.39,
       "current_price": 2.51,
-      "profit_pct": -24.72,
-      "weight": 3.9
+      "profit_pct": -25.96,
+      "weight": 3.0
     },
     {
       "code": "601952",
       "name": "苏垦农发",
       "shares": 200,
       "cost": 9.9751,
-      "current_price": 7.91,
-      "profit_pct": -20.7,
-      "weight": 24.8
+      "current_price": 7.92,
+      "profit_pct": -20.6,
+      "weight": 19.1
     },
     {
       "code": "603993",
@@ -57,7 +84,33 @@
       "cost": 34.6574,
       "current_price": 12.58,
       "profit_pct": -63.7,
-      "weight": 19.7
+      "weight": 15.2
+    }
+  ],
+  "risks": [
+    "sentiment_missing(情绪数据缺失,未判情绪门槛,MA20照常)"
+  ],
+  "timestamp": "2026-12-02T14:47:05",
+  "alerts": [
+    {
+      "id": 2926,
+      "ts": "2026-12-02 09:30:10",
+      "trade_date": "2026-12-02",
+      "code": "002042",
+      "name": "华孚时尚",
+      "type": "target",
+      "message": "触及止盈参考位 4.23",
+      "is_read": 0
+    },
+    {
+      "id": 2918,
+      "ts": "2026-12-02 09:25:29",
+      "trade_date": "2026-12-02",
+      "code": "002283",
+      "name": "天润工业",
+      "type": "target",
+      "message": "触及止盈参考位 6.8",
+      "is_read": 0
     }
   ],
   "risks": [],

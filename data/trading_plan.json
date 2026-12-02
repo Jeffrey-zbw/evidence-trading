@@ -6,14 +6,14 @@
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "暂无特别风险提示，按既有止损/止盈纪律执行"
+      "rules": "天润工业 已触及止盈线，可按计划部分兑现"
     },
     {
       "name": "规则化提示",
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "动量突破(momentum) 自动转观察:稳健分 -2.3% < -1%;该策略信号 observation-only,不建议新增仓位(仅供参考)"
+      "rules": "动量突破(momentum) 自动转观察:稳健分 -2.8% < -1%;该策略信号 observation-only,不建议新增仓位(仅供参考)"
     },
     {
       "name": "规则化提示",
