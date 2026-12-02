@@ -54,3 +54,5 @@ python3 backend/snapshot_export.py
 
 - 仓库内只有匿名化 JSON 与前端代码，**无任何密钥**（`.env` 在 `~/stockquant/`，git 不跟踪）
 - 快照流水线依赖本机 SSH 私钥（`D:\stockquant-ssh`，仅本机存在，不入仓库）
+
+> AI生成
