@@ -1,7 +1,7 @@
 {
-  "total_value": 8273.0,
-  "total_pnl": -7535.79,
-  "total_pnl_pct": -91.09,
+  "total_value": 8266.0,
+  "total_pnl": -7542.79,
+  "total_pnl_pct": -91.25,
   "risk_score": null,
   "risk_level": "防守（双门槛关闭）",
   "positions": [
@@ -10,26 +10,26 @@
       "name": "太阳能",
       "shares": 300,
       "cost": 4.5967,
-      "current_price": 4.2,
-      "profit_pct": -8.63,
-      "weight": 15.2
+      "current_price": 4.21,
+      "profit_pct": -8.41,
+      "weight": 15.3
     },
     {
       "code": "002031",
       "name": "巨轮智能",
       "shares": 200,
       "cost": 5.5625,
-      "current_price": 4.7,
-      "profit_pct": -15.51,
-      "weight": 11.4
+      "current_price": 4.69,
+      "profit_pct": -15.69,
+      "weight": 11.3
     },
     {
       "code": "002042",
       "name": "华孚时尚",
       "shares": 200,
       "cost": 3.81,
-      "current_price": 4.18,
-      "profit_pct": 9.71,
+      "current_price": 4.16,
+      "profit_pct": 9.19,
       "weight": 10.1
     },
     {
@@ -73,8 +73,8 @@
       "name": "苏垦农发",
       "shares": 200,
       "cost": 9.9751,
-      "current_price": 7.92,
-      "profit_pct": -20.6,
+      "current_price": 7.91,
+      "profit_pct": -20.7,
       "weight": 19.1
     },
     {
@@ -82,15 +82,15 @@
       "name": "洛阳钼业",
       "shares": 100,
       "cost": 34.6574,
-      "current_price": 12.58,
-      "profit_pct": -63.7,
+      "current_price": 12.56,
+      "profit_pct": -63.76,
       "weight": 15.2
     }
   ],
   "risks": [
     "sentiment_missing(情绪数据缺失,未判情绪门槛,MA20照常)"
   ],
-  "timestamp": "2026-12-02T14:47:05",
+  "timestamp": "2026-12-02T15:08:22",
   "alerts": [
     {
       "id": 2926,
