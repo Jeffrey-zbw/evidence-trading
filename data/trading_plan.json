@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "plans": [
     {
       "name": "规则化提示",
@@ -13,7 +13,7 @@
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "动量突破(momentum) 自动转观察:稳健分 -2.4% < -1%;该策略信号 observation-only,不建议新增仓位(仅供参考)"
+      "rules": "动量突破(momentum) 自动转观察:稳健分 -2.3% < -1%;该策略信号 observation-only,不建议新增仓位(仅供参考)"
     },
     {
       "name": "规则化提示",
