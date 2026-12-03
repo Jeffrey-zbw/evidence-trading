@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "plans": [
     {
       "name": "规则化提示",
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "天润工业 已触及止盈线，可按计划部分兑现"
+      "rules": "当日双门槛关闭(情绪分 59 < 60(情绪门槛))，信号胜率偏低，建议轻仓防守"
     },
     {
       "name": "规则化提示",
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "动量突破(momentum) 自动转观察:稳健分 -2.8% < -1%;该策略信号 observation-only,不建议新增仓位(仅供参考)"
+      "rules": "动量突破(momentum) 自动转观察:未达退化阈值,状态保持;该策略信号 observation-only,不建议新增仓位(仅供参考)"
     },
     {
       "name": "规则化提示",
