@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "plans": [
     {
       "name": "规则化提示",
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "暂无特别风险提示，按既有止损/止盈纪律执行"
+      "rules": "市场情绪偏弱(20分)，避免追高，谨慎开新仓"
     },
     {
       "name": "规则化提示",
@@ -20,21 +20,28 @@
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "均线多头(bull_align) 自动转观察:稳健分 -6.2% < -1%、N 日胜率 28.0% < 30%(286 笔);该策略信号 observation-only,不建议新增仓位(仅供参考)"
+      "rules": "均线多头(bull_align) 自动转观察:稳健分 -6.1% < -1%、N 日胜率 27.4% < 30%(277 笔);该策略信号 observation-only,不建议新增仓位(仅供参考)"
     },
     {
       "name": "规则化提示",
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "回踩MA20(pullback) 自动转观察:稳健分 -2.7% < -1%、N 日胜率 24.7% < 30%(292 笔);该策略信号 observation-only,不建议新增仓位(仅供参考)"
+      "rules": "超跌反弹(oversold) 自动转观察:最近 2 个信号日 0 候选;该策略信号 observation-only,不建议新增仓位(仅供参考)"
     },
     {
       "name": "规则化提示",
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "布林突破(boll_break) 自动转观察:稳健分 -1.6% < -1%;该策略信号 observation-only,不建议新增仓位(仅供参考)"
+      "rules": "回踩MA20(pullback) 自动转观察:稳健分 -4.2% < -1%、N 日胜率 24.9% < 30%(285 笔);该策略信号 observation-only,不建议新增仓位(仅供参考)"
+    },
+    {
+      "name": "规则化提示",
+      "code": "",
+      "stop_profit": null,
+      "stop_loss": null,
+      "rules": "布林突破(boll_break) 自动转观察:未达退化阈值,状态保持;该策略信号 observation-only,不建议新增仓位(仅供参考)"
     },
     {
       "name": "规则化提示",
