@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-06",
   "plans": [
     {
       "name": "规则化提示",
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "当日双门槛关闭(情绪分 59 < 60(情绪门槛))，信号胜率偏低，建议轻仓防守"
+      "rules": "暂无特别风险提示，按既有止损/止盈纪律执行"
     },
     {
       "name": "规则化提示",
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "动量突破(momentum) 自动转观察:未达退化阈值,状态保持;该策略信号 observation-only,不建议新增仓位(仅供参考)"
+      "rules": "动量突破(momentum) 已自动退役:observing 连续 10 期无改善;历史 picks/reviews 全部保留,其信号 observation-only;复活:python -m app.jobs.strategy_guard revive momentum(仅供参考)"
     },
     {
       "name": "规则化提示",
@@ -21,6 +21,13 @@
       "stop_profit": null,
       "stop_loss": null,
       "rules": "均线多头(bull_align) 已自动退役:observing 连续 10 期无改善;历史 picks/reviews 全部保留,其信号 observation-only;复活:python -m app.jobs.strategy_guard revive bull_align(仅供参考)"
+    },
+    {
+      "name": "规则化提示",
+      "code": "",
+      "stop_profit": null,
+      "stop_loss": null,
+      "rules": "超跌反弹(oversold) 自动转观察:稳健分 -1.5% < -1%、最近 2 个信号日 0 候选;该策略信号 observation-only,不建议新增仓位(仅供参考)"
     },
     {
       "name": "规则化提示",
