@@ -1,7 +1,7 @@
 {
-  "total_value": 5811.0,
-  "total_pnl": -2936.77,
-  "total_pnl_pct": -50.54,
+  "total_value": 5831.0,
+  "total_pnl": -2916.77,
+  "total_pnl_pct": -50.02,
   "risk_score": null,
   "risk_level": "防守（双门槛关闭）",
   "positions": [
@@ -10,9 +10,9 @@
       "name": "太阳能",
       "shares": 300,
       "cost": 4.5967,
-      "current_price": 4.05,
-      "profit_pct": -11.89,
-      "weight": 20.9
+      "current_price": 4.08,
+      "profit_pct": -11.24,
+      "weight": 21.0
     },
     {
       "code": "002031",
@@ -37,17 +37,17 @@
       "name": "中国中冶",
       "shares": 100,
       "cost": 3.39,
-      "current_price": 2.52,
-      "profit_pct": -25.66,
-      "weight": 4.3
+      "current_price": 2.54,
+      "profit_pct": -25.07,
+      "weight": 4.4
     },
     {
       "code": "601952",
       "name": "苏垦农发",
       "shares": 200,
       "cost": 9.9751,
-      "current_price": 7.97,
-      "profit_pct": -20.1,
+      "current_price": 7.99,
+      "profit_pct": -19.9,
       "weight": 27.4
     },
     {
@@ -55,15 +55,15 @@
       "name": "洛阳钼业",
       "shares": 100,
       "cost": 34.6574,
-      "current_price": 12.17,
-      "profit_pct": -64.88,
-      "weight": 20.9
+      "current_price": 12.22,
+      "profit_pct": -64.74,
+      "weight": 21.0
     }
   ],
   "risks": [
     "情绪分 37 < 60(情绪门槛)"
   ],
-  "timestamp": "2026-12-07T13:40:51",
+  "timestamp": "2026-12-07T14:45:05",
   "alerts": [
     {
       "id": 3565,
