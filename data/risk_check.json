@@ -1,7 +1,7 @@
 {
-  "total_value": 5814.0,
-  "total_pnl": -2933.77,
-  "total_pnl_pct": -50.46,
+  "total_value": 5811.0,
+  "total_pnl": -2936.77,
+  "total_pnl_pct": -50.54,
   "risk_score": null,
   "risk_level": "防守（双门槛关闭）",
   "positions": [
@@ -19,17 +19,17 @@
       "name": "巨轮智能",
       "shares": 200,
       "cost": 5.5625,
-      "current_price": 4.56,
-      "profit_pct": -18.02,
-      "weight": 15.7
+      "current_price": 4.43,
+      "profit_pct": -20.36,
+      "weight": 15.2
     },
     {
       "code": "002283",
       "name": "天润工业",
       "shares": 100,
       "cost": 4.565,
-      "current_price": 6.46,
-      "profit_pct": 41.51,
+      "current_price": 6.47,
+      "profit_pct": 41.73,
       "weight": 11.1
     },
     {
@@ -37,8 +37,8 @@
       "name": "中国中冶",
       "shares": 100,
       "cost": 3.39,
-      "current_price": 2.5,
-      "profit_pct": -26.25,
+      "current_price": 2.52,
+      "profit_pct": -25.66,
       "weight": 4.3
     },
     {
@@ -46,23 +46,36 @@
       "name": "苏垦农发",
       "shares": 200,
       "cost": 9.9751,
-      "current_price": 7.83,
-      "profit_pct": -21.5,
-      "weight": 26.9
+      "current_price": 7.97,
+      "profit_pct": -20.1,
+      "weight": 27.4
     },
     {
       "code": "603993",
       "name": "洛阳钼业",
       "shares": 100,
       "cost": 34.6574,
-      "current_price": 12.25,
-      "profit_pct": -64.65,
-      "weight": 21.1
+      "current_price": 12.17,
+      "profit_pct": -64.88,
+      "weight": 20.9
     }
   ],
-  "risks": [],
-  "timestamp": "2026-12-06T14:45:20",
-  "alerts": [],
+  "risks": [
+    "情绪分 37 < 60(情绪门槛)"
+  ],
+  "timestamp": "2026-12-07T13:40:51",
+  "alerts": [
+    {
+      "id": 3565,
+      "ts": "2026-12-07 10:46:45",
+      "trade_date": "2026-12-07",
+      "code": "601952",
+      "name": "苏垦农发",
+      "type": "target",
+      "message": "触及止盈参考位 8.04",
+      "is_read": 0
+    }
+  ],
   "positions_source": "portfolio-api",
   "note": "不构成投资建议",
   "data_source": "stockquant-snapshot"
