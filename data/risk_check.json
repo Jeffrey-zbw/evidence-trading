@@ -1,7 +1,7 @@
 {
-  "total_value": 5831.0,
-  "total_pnl": -2916.77,
-  "total_pnl_pct": -50.02,
+  "total_value": 5951.0,
+  "total_pnl": -2796.77,
+  "total_pnl_pct": -47.0,
   "risk_score": null,
   "risk_level": "防守（双门槛关闭）",
   "positions": [
@@ -10,65 +10,66 @@
       "name": "太阳能",
       "shares": 300,
       "cost": 4.5967,
-      "current_price": 4.08,
-      "profit_pct": -11.24,
-      "weight": 21.0
+      "current_price": 4.12,
+      "profit_pct": -10.37,
+      "weight": 20.8
     },
     {
       "code": "002031",
       "name": "巨轮智能",
       "shares": 200,
       "cost": 5.5625,
-      "current_price": 4.43,
-      "profit_pct": -20.36,
-      "weight": 15.2
+      "current_price": 4.56,
+      "profit_pct": -18.02,
+      "weight": 15.3
     },
     {
       "code": "002283",
       "name": "天润工业",
       "shares": 100,
       "cost": 4.565,
-      "current_price": 6.47,
-      "profit_pct": 41.73,
-      "weight": 11.1
+      "current_price": 6.71,
+      "profit_pct": 46.99,
+      "weight": 11.3
     },
     {
       "code": "601618",
       "name": "中国中冶",
       "shares": 100,
       "cost": 3.39,
-      "current_price": 2.54,
-      "profit_pct": -25.07,
-      "weight": 4.4
+      "current_price": 2.55,
+      "profit_pct": -24.78,
+      "weight": 4.3
     },
     {
       "code": "601952",
       "name": "苏垦农发",
       "shares": 200,
       "cost": 9.9751,
-      "current_price": 7.99,
-      "profit_pct": -19.9,
-      "weight": 27.4
+      "current_price": 8.07,
+      "profit_pct": -19.1,
+      "weight": 27.1
     },
     {
       "code": "603993",
       "name": "洛阳钼业",
       "shares": 100,
       "cost": 34.6574,
-      "current_price": 12.22,
-      "profit_pct": -64.74,
-      "weight": 21.0
+      "current_price": 12.63,
+      "profit_pct": -63.56,
+      "weight": 21.2
     }
   ],
   "risks": [
-    "情绪分 37 < 60(情绪门槛)"
+    "上证3601 ≤ MA20 3602(趋势门槛)",
+    "情绪分 52 < 60(情绪门槛)"
   ],
-  "timestamp": "2026-12-07T14:45:05",
+  "timestamp": "2026-12-08T14:45:07",
   "alerts": [
     {
-      "id": 3565,
-      "ts": "2026-12-07 10:46:45",
-      "trade_date": "2026-12-07",
+      "id": 3566,
+      "ts": "2026-12-08 09:30:17",
+      "trade_date": "2026-12-08",
       "code": "601952",
       "name": "苏垦农发",
       "type": "target",
