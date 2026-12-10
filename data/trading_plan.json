@@ -1,12 +1,19 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "plans": [
     {
       "name": "规则化提示",
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "暂无特别风险提示，按既有止损/止盈纪律执行"
+      "rules": "当日双门槛关闭(情绪分 56 < 60(情绪门槛))，信号胜率偏低，建议轻仓防守"
+    },
+    {
+      "name": "规则化提示",
+      "code": "",
+      "stop_profit": null,
+      "stop_loss": null,
+      "rules": "天润工业 已触及止盈线，可按计划部分兑现"
     },
     {
       "name": "规则化提示",
@@ -27,7 +34,7 @@
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "超跌反弹(oversold) 自动转观察:样本不足:各折 [37, 0, 29, 16],第[2]折<5 笔,状态保持(30 日窗口每折仅 ~7 天,属特性非 bug);该策略信号 observation-only,不建议新增仓位(仅供参考)"
+      "rules": "超跌反弹(oversold) 自动转观察:样本不足:各折 [37, 3, 36, 7],第[2]折<5 笔,状态保持(30 日窗口每折仅 ~7 天,属特性非 bug);该策略信号 observation-only,不建议新增仓位(仅供参考)"
     },
     {
       "name": "规则化提示",
