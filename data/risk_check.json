@@ -1,7 +1,7 @@
 {
-  "total_value": 4718.0,
-  "total_pnl": -2654.7,
-  "total_pnl_pct": -56.27,
+  "total_value": 4674.0,
+  "total_pnl": -2698.7,
+  "total_pnl_pct": -57.74,
   "risk_score": null,
   "risk_level": "开放（双门槛开启）",
   "positions": [
@@ -10,8 +10,8 @@
       "name": "太阳能",
       "shares": 200,
       "cost": 5.6102,
-      "current_price": 4.18,
-      "profit_pct": -25.49,
+      "current_price": 4.14,
+      "profit_pct": -26.21,
       "weight": 17.7
     },
     {
@@ -19,17 +19,17 @@
       "name": "天润工业",
       "shares": 100,
       "cost": 4.565,
-      "current_price": 7.3,
-      "profit_pct": 59.91,
-      "weight": 15.5
+      "current_price": 7.21,
+      "profit_pct": 57.94,
+      "weight": 15.4
     },
     {
       "code": "601618",
       "name": "中国中冶",
       "shares": 100,
       "cost": 3.334,
-      "current_price": 2.6,
-      "profit_pct": -22.02,
+      "current_price": 2.56,
+      "profit_pct": -23.22,
       "weight": 5.5
     },
     {
@@ -37,39 +37,39 @@
       "name": "苏垦农发",
       "shares": 200,
       "cost": 9.9751,
-      "current_price": 8.2,
-      "profit_pct": -17.8,
-      "weight": 34.8
+      "current_price": 8.17,
+      "profit_pct": -18.1,
+      "weight": 35.0
     },
     {
       "code": "603993",
       "name": "洛阳钼业",
       "shares": 100,
       "cost": 34.6574,
-      "current_price": 12.52,
-      "profit_pct": -63.87,
-      "weight": 26.5
+      "current_price": 12.35,
+      "profit_pct": -64.37,
+      "weight": 26.4
     }
   ],
   "risks": [
     "sentiment_missing(情绪数据缺失,未判情绪门槛,MA20照常)"
   ],
-  "timestamp": "2026-12-14T16:12:00",
+  "timestamp": "2026-12-15T16:33:01",
   "alerts": [
     {
-      "id": 3197,
-      "ts": "2026-12-14 10:17:14",
-      "trade_date": "2026-12-14",
-      "code": "002283",
-      "name": "天润工业",
-      "type": "surge",
-      "message": "盘中大涨 7.22%",
+      "id": 3543,
+      "ts": "2026-12-15 09:47:52",
+      "trade_date": "2026-12-15",
+      "code": "601618",
+      "name": "中国中冶",
+      "type": "target",
+      "message": "触及止盈参考位 2.61",
       "is_read": 0
     },
     {
-      "id": 3171,
-      "ts": "2026-12-14 10:03:10",
-      "trade_date": "2026-12-14",
+      "id": 3530,
+      "ts": "2026-12-15 09:25:16",
+      "trade_date": "2026-12-15",
       "code": "002283",
       "name": "天润工业",
       "type": "target",

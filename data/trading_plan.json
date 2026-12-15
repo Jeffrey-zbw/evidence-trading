@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "plans": [
     {
       "name": "规则化提示",
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "天润工业 已触及止盈线，可按计划部分兑现"
+      "rules": "暂无特别风险提示，按既有止损/止盈纪律执行"
     },
     {
       "name": "规则化提示",
@@ -20,21 +20,21 @@
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "均线多头(bull_align) 自动转观察:稳健分 -10.9% < -1%、N 日胜率 25.3% < 30%(293 笔);该策略信号 observation-only,不建议新增仓位(仅供参考)"
+      "rules": "均线多头(bull_align) 自动转观察:稳健分 -6.9% < -1%、N 日胜率 27.1% < 30%(292 笔);该策略信号 observation-only,不建议新增仓位(仅供参考)"
     },
     {
       "name": "规则化提示",
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "超跌反弹(oversold) 自动转观察:样本不足:各折 [28, 3, 42, 0],第[2, 4]折<5 笔,状态保持(30 日窗口每折仅 ~7 天,属特性非 bug);该策略信号 observation-only,不建议新增仓位(仅供参考)"
+      "rules": "超跌反弹(oversold) 自动转观察:样本不足:各折 [28, 13, 32, 0],第[4]折<5 笔,状态保持(30 日窗口每折仅 ~7 天,属特性非 bug);该策略信号 observation-only,不建议新增仓位(仅供参考)"
     },
     {
       "name": "规则化提示",
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "回踩MA20(pullback) 自动转观察:稳健分 -10.9% < -1%、N 日胜率 25.7% < 30%(288 笔);该策略信号 observation-only,不建议新增仓位(仅供参考)"
+      "rules": "回踩MA20(pullback) 自动转观察:稳健分 -4.3% < -1%、N 日胜率 29.7% < 30%(286 笔);该策略信号 observation-only,不建议新增仓位(仅供参考)"
     },
     {
       "name": "规则化提示",
