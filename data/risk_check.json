@@ -1,26 +1,26 @@
 {
-  "total_value": 4646.0,
-  "total_pnl": -2726.7,
-  "total_pnl_pct": -58.69,
+  "total_value": 4673.0,
+  "total_pnl": -2699.7,
+  "total_pnl_pct": -57.77,
   "risk_score": null,
-  "risk_level": "防守（双门槛关闭）",
+  "risk_level": "开放（双门槛开启）",
   "positions": [
     {
       "code": "000591",
       "name": "太阳能",
       "shares": 200,
       "cost": 5.6102,
-      "current_price": 4.09,
-      "profit_pct": -27.1,
-      "weight": 17.6
+      "current_price": 4.05,
+      "profit_pct": -27.81,
+      "weight": 17.3
     },
     {
       "code": "002283",
       "name": "天润工业",
       "shares": 100,
       "cost": 4.565,
-      "current_price": 7.2,
-      "profit_pct": 57.72,
+      "current_price": 7.24,
+      "profit_pct": 58.6,
       "weight": 15.5
     },
     {
@@ -28,8 +28,8 @@
       "name": "中国中冶",
       "shares": 100,
       "cost": 3.334,
-      "current_price": 2.53,
-      "profit_pct": -24.12,
+      "current_price": 2.54,
+      "profit_pct": -23.82,
       "weight": 5.4
     },
     {
@@ -37,9 +37,9 @@
       "name": "苏垦农发",
       "shares": 200,
       "cost": 9.9751,
-      "current_price": 8.0,
-      "profit_pct": -19.8,
-      "weight": 34.4
+      "current_price": 8.15,
+      "profit_pct": -18.3,
+      "weight": 34.9
     },
     {
       "code": "603993",
@@ -48,13 +48,13 @@
       "cost": 34.6574,
       "current_price": 12.55,
       "profit_pct": -63.79,
-      "weight": 27.0
+      "weight": 26.9
     }
   ],
   "risks": [
-    "情绪分 49 < 60(情绪门槛)"
+    "sentiment_missing(情绪数据缺失,未判情绪门槛,MA20照常)"
   ],
-  "timestamp": "2026-12-21T14:45:51",
+  "timestamp": "2026-12-22T14:46:21",
   "alerts": [],
   "positions_source": "portfolio-api",
   "note": "不构成投资建议",
