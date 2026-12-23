@@ -1,12 +1,19 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "plans": [
     {
       "name": "规则化提示",
       "code": "",
       "stop_profit": null,
       "stop_loss": null,
-      "rules": "暂无特别风险提示，按既有止损/止盈纪律执行"
+      "rules": "当日双门槛关闭(情绪分 22 < 60(情绪门槛))，信号胜率偏低，建议轻仓防守"
+    },
+    {
+      "name": "规则化提示",
+      "code": "",
+      "stop_profit": null,
+      "stop_loss": null,
+      "rules": "市场情绪偏弱(2分)，避免追高，谨慎开新仓"
     },
     {
       "name": "规则化提示",
