@@ -1,7 +1,7 @@
 {
-  "total_value": 4632.0,
-  "total_pnl": -2740.7,
-  "total_pnl_pct": -59.17,
+  "total_value": 4621.0,
+  "total_pnl": -2751.7,
+  "total_pnl_pct": -59.55,
   "risk_score": null,
   "risk_level": "防守（双门槛关闭）",
   "positions": [
@@ -19,8 +19,8 @@
       "name": "天润工业",
       "shares": 100,
       "cost": 4.565,
-      "current_price": 7.1,
-      "profit_pct": 55.53,
+      "current_price": 7.05,
+      "profit_pct": 54.44,
       "weight": 15.3
     },
     {
@@ -28,33 +28,34 @@
       "name": "中国中冶",
       "shares": 100,
       "cost": 3.334,
-      "current_price": 2.53,
-      "profit_pct": -24.12,
-      "weight": 5.5
+      "current_price": 2.51,
+      "profit_pct": -24.72,
+      "weight": 5.4
     },
     {
       "code": "601952",
       "name": "苏垦农发",
       "shares": 200,
       "cost": 9.9751,
-      "current_price": 8.12,
-      "profit_pct": -18.6,
-      "weight": 35.1
+      "current_price": 8.09,
+      "profit_pct": -18.9,
+      "weight": 35.0
     },
     {
       "code": "603993",
       "name": "洛阳钼业",
       "shares": 100,
       "cost": 34.6574,
-      "current_price": 12.49,
-      "profit_pct": -63.96,
-      "weight": 27.0
+      "current_price": 12.51,
+      "profit_pct": -63.9,
+      "weight": 27.1
     }
   ],
   "risks": [
-    "情绪分 22 < 60(情绪门槛)"
+    "上证3579 ≤ MA20 3622(趋势门槛)",
+    "情绪分 2 < 60(情绪门槛)"
   ],
-  "timestamp": "2026-12-23T14:45:40",
+  "timestamp": "2026-12-24T14:46:09",
   "alerts": [],
   "positions_source": "portfolio-api",
   "note": "不构成投资建议",
