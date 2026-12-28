@@ -256,7 +256,7 @@
                     <span>{{ apiStatus === 'ok' ? '系统正常' : apiStatus === 'error' ? '连接失败 · 已用快照降级' : '检查中...' }}</span>
                 </span>
                 <span class="status-item">{{ dataSource }}</span>
-                <span class="status-item">大陆 jeffrey-zbw.github.io/evidence-trading · 全球 evidence-trading.vercel.app · 数据 stockquant 每日快照 · 不构成投资建议</span>
+                <span class="status-item">jeffrey-zbw.github.io/evidence-trading · GitHub Pages 公网快照 · 数据 stockquant 每日快照 · 不构成投资建议</span>
                 <span class="status-date">{{ currentDate }}</span>
             </div>
 
@@ -623,7 +623,7 @@
                     applyThemeMode(saved);
                 });
                 
-                // API 基础 URL（自动检测，支持本地和 Vercel 部署）
+                // API 基础 URL（自动检测：本地有后端走实时 API，公网 Pages 无后端则自动降级为快照）
                 const API_BASE = window.location.origin + '/api';
                 
                 onMounted(async () => {
