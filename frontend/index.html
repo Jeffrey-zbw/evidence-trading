@@ -791,7 +791,8 @@
                 }
                 
                 function showQuoteDetail(stock) {
-                    window.open('https://quote.eastmoney.com/' + (stock.code.startsWith('6') ? 'sh' : 'sz') + '/' + stock.code + '.html', '_blank');
+                    const p = stock.code.startsWith('6') ? 'sh' : (stock.code.startsWith('8') || stock.code.startsWith('4') ? 'bj' : 'sz');
+                    window.open('https://quote.eastmoney.com/' + p + stock.code + '.html', '_blank');
                 }
                 
                 return {
