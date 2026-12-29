@@ -1,0 +1,535 @@
+{
+  "date": "2026-12-28",
+  "dates": [
+    "2026-12-28",
+    "2026-12-25",
+    "2026-12-24",
+    "2026-12-23",
+    "2026-12-22",
+    "2026-12-21",
+    "2026-12-18",
+    "2026-12-17",
+    "2026-12-16",
+    "2026-12-15",
+    "2026-12-14",
+    "2026-12-11",
+    "2026-12-10",
+    "2026-12-09",
+    "2026-12-08",
+    "2026-12-07",
+    "2026-12-04",
+    "2026-12-03",
+    "2026-12-02",
+    "2026-12-01",
+    "2026-11-30",
+    "2026-11-27",
+    "2026-11-26",
+    "2026-11-25",
+    "2026-11-24",
+    "2026-11-23",
+    "2026-11-20",
+    "2026-11-19",
+    "2026-11-18",
+    "2026-11-17"
+  ],
+  "sentiment": null,
+  "index_pct": -0.0011,
+  "review": {
+    "count": 31,
+    "avg_ret": 0.0036,
+    "win_rate": 0.484
+  },
+  "per_strategy": {
+    "momentum": {
+      "count": 7,
+      "avg_ret": 0.0246,
+      "win_rate": 0.714
+    },
+    "boll_break": {
+      "count": 6,
+      "avg_ret": -0.0151,
+      "win_rate": 0.167
+    },
+    "bull_align": {
+      "count": 8,
+      "avg_ret": 0.0212,
+      "win_rate": 0.875
+    },
+    "pullback": {
+      "count": 10,
+      "avg_ret": -0.014,
+      "win_rate": 0.2
+    }
+  },
+  "exit_breakdown": {
+    "止盈": 1,
+    "持有到期": 27,
+    "止损": 2,
+    "出场信号": 1
+  },
+  "gate": {
+    "open": 0,
+    "reasons": [
+      "上证3558 ≤ MA20 3625(趋势门槛)",
+      "情绪分 35 < 60(情绪门槛)"
+    ]
+  },
+  "holdings": [
+    {
+      "name": "苏垦农发",
+      "code": "601952",
+      "price": 8.23,
+      "day_pct": 0.0123,
+      "pnl_pct": -0.1749,
+      "value": 1646.0,
+      "flag": "",
+      "kline_source": "tencent"
+    },
+    {
+      "name": "洛阳钼业",
+      "code": "603993",
+      "price": 12.15,
+      "day_pct": -0.0122,
+      "pnl_pct": -0.6494,
+      "value": 1215.0,
+      "flag": "",
+      "kline_source": "tencent"
+    },
+    {
+      "name": "太阳能",
+      "code": "000591",
+      "price": 4.0,
+      "day_pct": 0.0076,
+      "pnl_pct": -0.287,
+      "value": 800.0,
+      "flag": "",
+      "kline_source": "tencent"
+    }
+  ],
+  "holdings_source": "snapshot",
+  "day_alerts": [],
+  "trades": [],
+  "robust": {
+    "run_id": "20261110_164206",
+    "finished": "2026-11-10 16:43:02",
+    "window": [
+      "2025-08-12",
+      "2026-11-09"
+    ],
+    "formula": "robust_score = 0.6×median(各折m_f) + 0.4×worst(最差折m_f);入选只看稳健分",
+    "ranking": [
+      {
+        "strategy": "momentum",
+        "name": "动量突破",
+        "fold_scores": [
+          0.0015,
+          0.0014,
+          0.0012,
+          0.0289
+        ],
+        "median": 0.0014,
+        "worst": 0.0012,
+        "robust_score": 0.0013,
+        "fold_trades": [
+          749,
+          748,
+          748,
+          738
+        ],
+        "fold_max_dd": [
+          -0.0757,
+          -0.1342,
+          -0.126,
+          -0.3215
+        ],
+        "status": "ok",
+        "high_dd": true,
+        "notes": [],
+        "rank": 1,
+        "oos_rank": 1,
+        "in_sample_rank": 2
+      },
+      {
+        "strategy": "boll_break",
+        "name": "布林突破",
+        "fold_scores": [
+          0.0008,
+          0.0028,
+          -0.002,
+          0.004
+        ],
+        "median": 0.0018,
+        "worst": -0.002,
+        "robust_score": 0.0003,
+        "fold_trades": [
+          748,
+          744,
+          750,
+          738
+        ],
+        "fold_max_dd": [
+          -0.177,
+          -0.1012,
+          -0.2951,
+          -0.2921
+        ],
+        "status": "ok",
+        "high_dd": true,
+        "notes": [],
+        "rank": 2,
+        "oos_rank": 2,
+        "in_sample_rank": 3
+      },
+      {
+        "strategy": "bull_align",
+        "name": "均线多头",
+        "fold_scores": [
+          -0.0088,
+          0.0047,
+          0.0019,
+          -0.0032
+        ],
+        "median": -0.0007,
+        "worst": -0.0088,
+        "robust_score": -0.0039,
+        "fold_trades": [
+          747,
+          749,
+          746,
+          737
+        ],
+        "fold_max_dd": [
+          -0.2772,
+          -0.3313,
+          -0.1909,
+          -0.6927
+        ],
+        "status": "ok",
+        "high_dd": true,
+        "notes": [],
+        "rank": 3,
+        "oos_rank": 3,
+        "in_sample_rank": 4
+      },
+      {
+        "strategy": "oversold",
+        "name": "超跌反弹",
+        "fold_scores": [
+          0.0076,
+          0.0,
+          -0.0173,
+          0.0988
+        ],
+        "median": 0.0038,
+        "worst": -0.0173,
+        "robust_score": -0.0046,
+        "fold_trades": [
+          19,
+          56,
+          155,
+          130
+        ],
+        "fold_max_dd": [
+          -0.0115,
+          -0.0673,
+          -0.2237,
+          -0.1035
+        ],
+        "status": "ok",
+        "high_dd": false,
+        "notes": [],
+        "rank": 4,
+        "oos_rank": 4,
+        "in_sample_rank": 1
+      },
+      {
+        "strategy": "pullback",
+        "name": "回踩MA20",
+        "fold_scores": [
+          -0.0007,
+          0.003,
+          0.0038,
+          -0.0552
+        ],
+        "median": 0.0011,
+        "worst": -0.0552,
+        "robust_score": -0.0214,
+        "fold_trades": [
+          749,
+          748,
+          743,
+          735
+        ],
+        "fold_max_dd": [
+          -0.1764,
+          -0.1534,
+          -0.2392,
+          -0.4866
+        ],
+        "status": "ok",
+        "high_dd": true,
+        "notes": [],
+        "rank": 5,
+        "oos_rank": 5,
+        "in_sample_rank": 5
+      }
+    ],
+    "bias": [
+      {
+        "strategy": "momentum",
+        "name": "动量突破",
+        "in_sample_rank": 2,
+        "oos_rank": 1,
+        "note": "样本外更稳:稳健分排名高于样本内排名"
+      },
+      {
+        "strategy": "boll_break",
+        "name": "布林突破",
+        "in_sample_rank": 3,
+        "oos_rank": 2,
+        "note": "样本外更稳:稳健分排名高于样本内排名"
+      },
+      {
+        "strategy": "bull_align",
+        "name": "均线多头",
+        "in_sample_rank": 4,
+        "oos_rank": 3,
+        "note": "样本外更稳:稳健分排名高于样本内排名"
+      },
+      {
+        "strategy": "oversold",
+        "name": "超跌反弹",
+        "in_sample_rank": 1,
+        "oos_rank": 4,
+        "note": "样本内幸存者偏差:样本内排名高于样本外稳健排名,全窗口好表现可能靠运气而非稳定"
+      }
+    ],
+    "folds": [
+      {
+        "fold": 1,
+        "range": [
+          "2025-08-12",
+          "2025-12-02"
+        ],
+        "days": 75,
+        "per_strategy": {
+          "momentum": {
+            "trades": 749,
+            "avg_ret": 0.0015,
+            "win_rate": 0.489,
+            "max_dd": -0.0757
+          },
+          "bull_align": {
+            "trades": 747,
+            "avg_ret": -0.0088,
+            "win_rate": 0.368,
+            "max_dd": -0.2772
+          },
+          "oversold": {
+            "trades": 19,
+            "avg_ret": 0.0076,
+            "win_rate": 0.579,
+            "max_dd": -0.0115
+          },
+          "pullback": {
+            "trades": 749,
+            "avg_ret": -0.0007,
+            "win_rate": 0.324,
+            "max_dd": -0.1764
+          },
+          "boll_break": {
+            "trades": 748,
+            "avg_ret": 0.0008,
+            "win_rate": 0.451,
+            "max_dd": -0.177
+          }
+        }
+      },
+      {
+        "fold": 2,
+        "range": [
+          "2025-12-03",
+          "2026-03-27"
+        ],
+        "days": 75,
+        "per_strategy": {
+          "momentum": {
+            "trades": 748,
+            "avg_ret": 0.0014,
+            "win_rate": 0.492,
+            "max_dd": -0.1342
+          },
+          "bull_align": {
+            "trades": 749,
+            "avg_ret": 0.0047,
+            "win_rate": 0.439,
+            "max_dd": -0.3313
+          },
+          "oversold": {
+            "trades": 56,
+            "avg_ret": 0.0,
+            "win_rate": 0.446,
+            "max_dd": -0.0673
+          },
+          "pullback": {
+            "trades": 748,
+            "avg_ret": 0.003,
+            "win_rate": 0.405,
+            "max_dd": -0.1534
+          },
+          "boll_break": {
+            "trades": 744,
+            "avg_ret": 0.0028,
+            "win_rate": 0.444,
+            "max_dd": -0.1012
+          }
+        }
+      },
+      {
+        "fold": 3,
+        "range": [
+          "2026-03-30",
+          "2026-07-17"
+        ],
+        "days": 75,
+        "per_strategy": {
+          "momentum": {
+            "trades": 748,
+            "avg_ret": 0.0012,
+            "win_rate": 0.493,
+            "max_dd": -0.126
+          },
+          "bull_align": {
+            "trades": 746,
+            "avg_ret": 0.0019,
+            "win_rate": 0.444,
+            "max_dd": -0.1909
+          },
+          "oversold": {
+            "trades": 155,
+            "avg_ret": -0.0173,
+            "win_rate": 0.355,
+            "max_dd": -0.2237
+          },
+          "pullback": {
+            "trades": 743,
+            "avg_ret": 0.0038,
+            "win_rate": 0.436,
+            "max_dd": -0.2392
+          },
+          "boll_break": {
+            "trades": 750,
+            "avg_ret": -0.002,
+            "win_rate": 0.449,
+            "max_dd": -0.2951
+          }
+        }
+      },
+      {
+        "fold": 4,
+        "range": [
+          "2026-07-20",
+          "2026-11-09"
+        ],
+        "days": 75,
+        "per_strategy": {
+          "momentum": {
+            "trades": 738,
+            "avg_ret": 0.0289,
+            "win_rate": 0.423,
+            "max_dd": -0.3215
+          },
+          "bull_align": {
+            "trades": 737,
+            "avg_ret": -0.0032,
+            "win_rate": 0.323,
+            "max_dd": -0.6927
+          },
+          "oversold": {
+            "trades": 130,
+            "avg_ret": 0.0988,
+            "win_rate": 0.569,
+            "max_dd": -0.1035
+          },
+          "pullback": {
+            "trades": 735,
+            "avg_ret": -0.0552,
+            "win_rate": 0.29,
+            "max_dd": -0.4866
+          },
+          "boll_break": {
+            "trades": 738,
+            "avg_ret": 0.004,
+            "win_rate": 0.34,
+            "max_dd": -0.2921
+          }
+        }
+      }
+    ],
+    "disclaimer": "以上为回测/数据统计结果,仅供研究参考,不构成投资建议,不荐股。"
+  },
+  "summary": {
+    "market": {
+      "index_pct": -0.0011,
+      "index_state": "偏空(指数<MA20)"
+    },
+    "sentiment": {
+      "score": null,
+      "limit_up": null,
+      "limit_down": null
+    },
+    "signal": {
+      "count": 31,
+      "win_rate": 0.484,
+      "avg_ret": 0.0036
+    },
+    "samples": {
+      "per_strategy": {
+        "momentum": {
+          "count": 7,
+          "avg_ret": 0.0246,
+          "win_rate": 0.714
+        },
+        "boll_break": {
+          "count": 6,
+          "avg_ret": -0.0151,
+          "win_rate": 0.167
+        },
+        "bull_align": {
+          "count": 8,
+          "avg_ret": 0.0212,
+          "win_rate": 0.875
+        },
+        "pullback": {
+          "count": 10,
+          "avg_ret": -0.014,
+          "win_rate": 0.2
+        }
+      },
+      "exit_breakdown": {
+        "止盈": 1,
+        "持有到期": 27,
+        "止损": 2,
+        "出场信号": 1
+      }
+    },
+    "holdings": {
+      "count": 3,
+      "total_day_pct": 0.003,
+      "total_pnl_pct": -0.4439,
+      "source": "snapshot",
+      "stop_broken": [],
+      "target_hit": []
+    }
+  },
+  "advice": [
+    "当日双门槛关闭(上证3558 ≤ MA20 3625(趋势门槛)；情绪分 35 < 60(情绪门槛))，信号胜率偏低，建议轻仓防守",
+    "动量突破(momentum) 已自动退役:observing 连续 10 期无改善;历史 picks/reviews 全部保留,其信号 observation-only;复活:python -m app.jobs.strategy_guard revive momentum(仅供参考)",
+    "均线多头(bull_align) 已自动退役:observing 连续 10 期无改善;历史 picks/reviews 全部保留,其信号 observation-only;复活:python -m app.jobs.strategy_guard revive bull_align(仅供参考)",
+    "超跌反弹(oversold) 已自动退役:observing 连续 10 期无改善;历史 picks/reviews 全部保留,其信号 observation-only;复活:python -m app.jobs.strategy_guard revive oversold(仅供参考)",
+    "回踩MA20(pullback) 已自动退役:observing 连续 10 期无改善;历史 picks/reviews 全部保留,其信号 observation-only;复活:python -m app.jobs.strategy_guard revive pullback(仅供参考)",
+    "布林突破(boll_break) 已自动退役:observing 连续 10 期无改善;历史 picks/reviews 全部保留,其信号 observation-only;复活:python -m app.jobs.strategy_guard revive boll_break(仅供参考)",
+    "以上为基于系统数据的规则化提示,不构成投资建议"
+  ],
+  "disclaimer": "复盘为数据统计结果,不构成投资建议"
+}

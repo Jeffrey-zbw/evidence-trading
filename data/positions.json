@@ -1,0 +1,50 @@
+{
+  "items": [
+    {
+      "code": "000591",
+      "name": "太阳能",
+      "cost": 5.6102,
+      "qty": 200,
+      "stop": 3.84,
+      "target": 4.1,
+      "levels_date": "2026-12-25",
+      "source": "截图:vision",
+      "updated_at": "2026-12-25 11:19:30",
+      "buy_date": null,
+      "price": 3.94,
+      "pct_chg": -1.5,
+      "pnl_pct": -0.2977
+    },
+    {
+      "code": "601952",
+      "name": "苏垦农发",
+      "cost": 9.9751,
+      "qty": 200,
+      "stop": 7.77,
+      "target": 8.49,
+      "levels_date": "2026-12-25",
+      "source": "截图:vision",
+      "updated_at": "2026-12-25 11:19:30",
+      "buy_date": null,
+      "price": 8.13,
+      "pct_chg": -1.22,
+      "pnl_pct": -0.185
+    },
+    {
+      "code": "603993",
+      "name": "洛阳钼业",
+      "cost": 34.6574,
+      "qty": 100,
+      "stop": 11.65,
+      "target": 12.95,
+      "levels_date": "2026-12-25",
+      "source": "截图:vision",
+      "updated_at": "2026-12-25 11:19:30",
+      "buy_date": null,
+      "price": 12.05,
+      "pct_chg": -0.82,
+      "pnl_pct": -0.6523
+    }
+  ],
+  "unread_alerts": 6
+}
