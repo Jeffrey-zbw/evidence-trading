@@ -3,7 +3,6 @@
     "backend/api.js": {}
   },
   "rewrites": [
-    { "source": "/api/:path*", "destination": "/backend/api.js" },
-    { "source": "/:path*", "destination": "/index.html" }
+    { "source": "/api/:path*", "destination": "/backend/api.js" }
   ]
 }
