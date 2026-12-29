@@ -3,6 +3,8 @@
   "builds": [
     { "src": "backend/api.js", "use": "@vercel/node" },
     { "src": "index.html", "use": "@vercel/static" },
+    { "src": "assets/*", "use": "@vercel/static" },
+    { "src": "data/*.json", "use": "@vercel/static" },
     { "src": "classic/index.html", "use": "@vercel/static" },
     { "src": "classic/vendor/vue.global.prod.js", "use": "@vercel/static" },
     { "src": "classic/vendor/element-plus.css", "use": "@vercel/static" },
