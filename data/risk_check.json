@@ -1,7 +1,7 @@
 {
-  "total_value": 3610.0,
-  "total_pnl": -2972.8,
-  "total_pnl_pct": -82.35,
+  "total_value": 3613.0,
+  "total_pnl": -2969.8,
+  "total_pnl_pct": -82.2,
   "risk_score": null,
   "risk_level": "防守（双门槛关闭）",
   "positions": [
@@ -10,9 +10,9 @@
       "name": "太阳能",
       "shares": 200,
       "cost": 5.6102,
-      "current_price": 3.94,
-      "profit_pct": -29.77,
-      "weight": 21.8
+      "current_price": 3.95,
+      "profit_pct": -29.59,
+      "weight": 21.9
     },
     {
       "code": "601952",
@@ -28,13 +28,13 @@
       "name": "洛阳钼业",
       "shares": 100,
       "cost": 34.6574,
-      "current_price": 12.08,
-      "profit_pct": -65.14,
+      "current_price": 12.09,
+      "profit_pct": -65.12,
       "weight": 33.5
     }
   ],
   "risks": [],
-  "timestamp": "2026-12-29T13:11:55",
+  "timestamp": "2026-12-29T13:12:29",
   "alerts": [],
   "positions_source": "portfolio-api",
   "note": "不构成投资建议",
