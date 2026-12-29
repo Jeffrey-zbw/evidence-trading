@@ -1,7 +1,7 @@
 {
-  "total_value": 3660.0,
-  "total_pnl": -2922.8,
-  "total_pnl_pct": -79.86,
+  "total_value": 3610.0,
+  "total_pnl": -2972.8,
+  "total_pnl_pct": -82.35,
   "risk_score": null,
   "risk_level": "防守（双门槛关闭）",
   "positions": [
@@ -10,34 +10,31 @@
       "name": "太阳能",
       "shares": 200,
       "cost": 5.6102,
-      "current_price": 4.0,
-      "profit_pct": -28.7,
-      "weight": 21.9
+      "current_price": 3.94,
+      "profit_pct": -29.77,
+      "weight": 21.8
     },
     {
       "code": "601952",
       "name": "苏垦农发",
       "shares": 200,
       "cost": 9.9751,
-      "current_price": 8.23,
-      "profit_pct": -17.49,
-      "weight": 45.0
+      "current_price": 8.07,
+      "profit_pct": -19.1,
+      "weight": 44.7
     },
     {
       "code": "603993",
       "name": "洛阳钼业",
       "shares": 100,
       "cost": 34.6574,
-      "current_price": 12.14,
-      "profit_pct": -64.97,
-      "weight": 33.2
+      "current_price": 12.08,
+      "profit_pct": -65.14,
+      "weight": 33.5
     }
   ],
-  "risks": [
-    "上证3558 ≤ MA20 3625(趋势门槛)",
-    "情绪分 35 < 60(情绪门槛)"
-  ],
-  "timestamp": "2026-12-28T14:45:12",
+  "risks": [],
+  "timestamp": "2026-12-29T13:11:55",
   "alerts": [],
   "positions_source": "portfolio-api",
   "note": "不构成投资建议",
