@@ -1,18 +1,9 @@
 {
-  "version": 2,
-  "builds": [
-    { "src": "backend/api.js", "use": "@vercel/node" },
-    { "src": "index.html", "use": "@vercel/static" },
-    { "src": "assets/*", "use": "@vercel/static" },
-    { "src": "data/*.json", "use": "@vercel/static" },
-    { "src": "classic/index.html", "use": "@vercel/static" },
-    { "src": "classic/vendor/vue.global.prod.js", "use": "@vercel/static" },
-    { "src": "classic/vendor/element-plus.css", "use": "@vercel/static" },
-    { "src": "classic/vendor/element-plus.full.min.js", "use": "@vercel/static" },
-    { "src": "classic/vendor/axios.min.js", "use": "@vercel/static" }
-  ],
-  "routes": [
-    { "src": "/api/(.*)", "dest": "/backend/api.js" },
-    { "src": "/(.*)", "dest": "/index.html" }
+  "functions": {
+    "backend/api.js": {}
+  },
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "/backend/api.js" },
+    { "source": "/:path*", "destination": "/index.html" }
   ]
 }
