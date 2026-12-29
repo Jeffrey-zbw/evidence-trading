@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
-"""stockquant API → 4 个 data/*.json 快照导出（卡片⑤）。铁律：全部取数成功后才原子替换旧文件；
-失败一律非零退出并打印原因，绝不写旧数据/半套数据。输出带「不构成投资建议」。"""
+"""stockquant API → 7 个 data/*.json 快照导出（卡片⑤ + 卡片 H5-ST-01 公网 3 件）。铁律：全部取数成功后才原子替换旧文件；
+失败一律非零退出并打印原因，绝不写旧数据/半套数据。输出带「不构成投资建议」。
+
+7 文件 = 老 4 件(market_summary/daily_picks/trading_plan/risk_check，模板口径)
+       + 公网 H5 静态快照 3 件(positions/trades/daily_report，API 原始 JSON，供 Vercel/Pages 静态站只读引用)。
+bat 侧无新步骤：同一入口同一命令，3 新文件随 git add data/ 一起进仓自动生效。
+"""
 import json, os, re, sys, tempfile, urllib.request
 from datetime import date, datetime
 from pathlib import Path
@@ -68,6 +73,21 @@ def main():
     except Exception as e:
         die(4, f"取数失败: {e}")
     items = (picks or {}).get("items") or []
+    # ── H5-ST-01 公网 3 件(API 原始 JSON 直出,严格校验,fail-fast;与老 4 件同批原子替换)──
+    try:
+        pub_positions = get_json(BASE + "/api/portfolio", token=token, timeout=30)
+        if not isinstance(pub_positions, dict) or not isinstance(pub_positions.get("items"), list):
+            die(4, f"portfolio 返回结构异常(需 items list): {str(pub_positions)[:200]}")
+        pub_trades = get_json(BASE + "/api/trades?limit=50", token=token, timeout=30)
+        if not isinstance(pub_trades, dict) or not isinstance(pub_trades.get("items"), list):
+            die(4, f"trades 返回结构异常(需 items list): {str(pub_trades)[:200]}")
+        pub_report = get_json(BASE + "/api/daily_report", token=token, timeout=180)  # 不带 date=API 默认最近一期;冷调用实测可达 30s+
+        if not isinstance(pub_report, dict) or pub_report.get("date") is None:
+            die(4, "daily_report(无 date)返回空/缺 date（最近一期报告尚未生成？）")
+    except SystemExit:
+        raise
+    except Exception as e:
+        die(4, f"公网快照取数失败: {e}")
     s = report.get("summary") or {}
     market, sentiment, signal = s.get("market") or {}, s.get("sentiment") or {}, s.get("signal") or {}
     win, hsum = signal.get("win_rate"), s.get("holdings") or {}
@@ -152,7 +172,9 @@ def main():
         "data_source": "stockquant-snapshot",
     }
     files = {"market_summary.json": market_summary, "daily_picks.json": daily_picks,
-             "trading_plan.json": trading_plan, "risk_check.json": risk_check}
+             "trading_plan.json": trading_plan, "risk_check.json": risk_check,
+             "positions.json": pub_positions, "trades.json": pub_trades,
+             "daily_report.json": pub_report}
     tmp = tempfile.mkdtemp(dir=DATA)       # 同盘原子替换：先全量写 tmp，再逐个 replace
     try:
         for name, obj in files.items():
